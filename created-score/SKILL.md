@@ -1,6 +1,6 @@
 ---
 name: created-score
-description: Score a product feature — or rank a list of features — with the CR/EATED prioritization framework: (Cost of Delay + Relevance) over (Entities + APIs + Testing + Experience + Doubt). Use when someone wants to size, prioritize, or sequence features by value-against-cost, or asks for a CR/EATED score. Returns a 1–5 score per axis with a short justification, an aggregate read against break-even, and the unknowns that would change the result.
+description: "Score a product feature — or rank a list of features — with the CR/EATED prioritization framework: (Cost of Delay + Relevance) over (Entities + APIs + Testing + Experience + Doubt). Use when someone wants to size, prioritize, or sequence features by value-against-cost, or asks for a CR/EATED score. Returns a 1–5 score per axis with a short justification, an aggregate read against break-even, and the unknowns that would change the result."
 ---
 
 <!--
